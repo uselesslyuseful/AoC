@@ -1,3 +1,5 @@
+import time
+start_time = time.perf_counter()
 with open("input.txt", "r", encoding="utf-8") as file:
     content = file.read()
 data = content.split("\n")
@@ -37,3 +39,8 @@ for i in range(len(trees)):
         if result_corner_3 in tree_set and result_corner_4 in tree_set:
             squares.add(tuple(sorted([(r1,c1),(r2,c2),result_corner_3, result_corner_4])))
 print(len(squares))
+
+end_time = time.perf_counter()
+elapsed = end_time - start_time
+
+print(f"Elapsed time: {elapsed:.4f} seconds")
