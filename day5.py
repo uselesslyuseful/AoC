@@ -1,5 +1,6 @@
-from itertools import product
 from collections import deque
+import time
+start_time = time.perf_counter()
 
 with open("input.txt", "r", encoding="utf-8") as file:
     content = file.read()
@@ -45,3 +46,8 @@ while queue:
             queue.append(nxt)
 
 print(sum(visited))
+
+end_time = time.perf_counter()
+elapsed = end_time - start_time
+
+print(f"Elapsed time: {elapsed:.4f} seconds")
