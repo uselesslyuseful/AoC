@@ -152,4 +152,4 @@ for node_id in grid_pos:
 
     real_coords[node_id] = (real_x, real_y)
 
-print(real_coords[2026])
+print(grid_pos, real_coords[2026])
